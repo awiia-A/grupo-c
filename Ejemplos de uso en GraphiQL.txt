@@ -1,0 +1,32 @@
+Ejemplos de uso en GraphiQL
+1. Actualizar estudiante
+mutation {
+  actualizarEstudiante(id: "1", nombre: "Ana P. Gómez", carrera: "Medicina") {
+    id
+    nombre
+    carrera
+  }
+}
+
+
+2. Eliminar estudiante
+mutation {
+  eliminarEstudiante(id: "1")
+}
+
+3. Actualizar estado de beca
+mutation {
+  actualizarEstadoBeca(id: "1", estado: "Aprobada") {
+    id
+    estado
+  }
+}
+
+4. Eliminar beca
+mutation {
+  eliminarBeca(id: "1")
+}
+
+
+
+
